@@ -1,0 +1,33 @@
+id,name,stencil,status,visible_px,T,C,L,E,reason
+1,side_cover,1,NOT VISIBLE,0,,,,,occluded in this CAD view
+2,box,2,PRESENT,420856,0.18,0.0,0.99,0.84,outline edge support 0.84 (>= 0.3)
+3,slanted_plate,3,NOT VISIBLE,0,,,,,occluded in this CAD view
+4,small_washer_2,4,NOT VISIBLE,0,,,,,occluded in this CAD view
+5,small_washer_1,5,NOT VISIBLE,0,,,,,occluded in this CAD view
+6,large_washer_5,6,PRESENT,2190,3.54,0.01,0.31,0.62,"part found (texture 3.5, contrast 0.31, outline 0.62)"
+7,large_washer_4,7,PRESENT,3956,5.43,0.18,0.54,0.35,"part found (texture 5.4, contrast 0.54, outline 0.35)"
+8,large_washer_3,8,PRESENT,1941,4.29,0.01,0.76,0.12,"part found (texture 4.3, contrast 0.76, outline 0.12)"
+9,large_washer_2,9,PRESENT,2662,6.13,0.27,0.49,0.52,"part found (texture 6.1, contrast 0.49, outline 0.52)"
+10,large_washer_1,10,PRESENT,3649,4.09,0.22,0.47,0.82,"part found (texture 4.1, contrast 0.47, outline 0.82)"
+11,M10_nuts_5,11,NOT VISIBLE,0,,,,,occluded in this CAD view
+12,M10_nuts_4,12,NOT VISIBLE,0,,,,,occluded in this CAD view
+13,M10_nuts_3,13,NOT VISIBLE,0,,,,,occluded in this CAD view
+14,M10_nuts_2,14,NOT VISIBLE,0,,,,,occluded in this CAD view
+15,M10_nuts_1,15,NOT VISIBLE,0,,,,,occluded in this CAD view
+16,M8_nuts_3,16,PRESENT,1018,0.68,0.1,0.48,0.55,"part found (texture 0.7, contrast 0.48, outline 0.55)"
+17,M8_nuts_6,17,NOT VISIBLE,0,,,,,occluded in this CAD view
+18,M8_nuts_5,18,NOT VISIBLE,0,,,,,occluded in this CAD view
+19,M8_nuts_4,19,NOT VISIBLE,0,,,,,occluded in this CAD view
+20,M8_nuts_1,20,NOT VISIBLE,0,,,,,occluded in this CAD view
+21,M8_nuts_2,21,NOT VISIBLE,0,,,,,occluded in this CAD view
+22,hex nut style 1 gradeab_iso-7_BRep_1.019,22,PRESENT,3193,6.62,0.08,0.64,0.4,"part found (texture 6.6, contrast 0.64, outline 0.40)"
+23,hex nut style 1 gradeab_iso-7_BRep_1.020,23,PRESENT,3905,7.15,0.1,0.77,0.7,"part found (texture 7.2, contrast 0.77, outline 0.70)"
+24,hex nut style 1 gradeab_iso-7_BRep_1.021,24,PRESENT,4841,3.61,0.15,0.76,0.67,"part found (texture 3.6, contrast 0.76, outline 0.67)"
+25,hex nut style 1 gradeab_iso-7_BRep_1.017,25,PRESENT,4961,6.78,0.09,0.55,0.35,"part found (texture 6.8, contrast 0.55, outline 0.35)"
+26,hex nut style 1 gradeab_iso-7_BRep_1.018,26,PRESENT,3154,4.95,0.05,0.59,0.56,"part found (texture 4.9, contrast 0.59, outline 0.56)"
+27,hex nut style 1 gradeab_iso-7_BRep_1.003,27,NOT VISIBLE,0,,,,,occluded in this CAD view
+28,hex nut style 1 gradeab_iso-7_BRep_1.004,28,NOT VISIBLE,0,,,,,occluded in this CAD view
+29,hex nut style 1 gradeab_iso-7_BRep_1.001,29,NOT VISIBLE,0,,,,,occluded in this CAD view
+30,hex nut style 1 gradeab_iso-7_BRep_1.002,30,NOT VISIBLE,0,,,,,occluded in this CAD view
+31,hex nut style 1 gradeab_iso-7_BRep_1.027,31,NOT VISIBLE,0,,,,,occluded in this CAD view
+32,hex nut style 1 gradeab_iso-7_BRep_1.028,32,PRESENT,845,3.99,0.05,0.54,0.55,"part found (texture 4.0, contrast 0.54, outline 0.55)"

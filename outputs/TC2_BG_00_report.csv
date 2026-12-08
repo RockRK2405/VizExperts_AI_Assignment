@@ -1,0 +1,33 @@
+id,name,stencil,status,visible_px,T,C,L,E,reason
+1,Side cover 2,1,NOT VISIBLE,0,,,,,occluded in this CAD view
+2,Side cover-1,2,PRESENT,165363,0.91,0.0,0.04,0.46,outline edge support 0.46 (>= 0.3)
+3,Large_washer-2,3,NOT VISIBLE,0,,,,,occluded in this CAD view
+4,Large_washer-3,4,NOT VISIBLE,0,,,,,occluded in this CAD view
+5,Large_washer-4,5,NOT VISIBLE,0,,,,,occluded in this CAD view
+6,Large_washer-5,6,NOT VISIBLE,0,,,,,occluded in this CAD view
+7,Large_washer-1,7,NOT VISIBLE,0,,,,,occluded in this CAD view
+8,Small_Washer_2,8,NOT VISIBLE,0,,,,,occluded in this CAD view
+9,Small_Washer_1,9,NOT VISIBLE,0,,,,,occluded in this CAD view
+10,Nuts_M10_5,10,NOT VISIBLE,0,,,,,occluded in this CAD view
+11,Nuts_M10_4,11,NOT VISIBLE,0,,,,,occluded in this CAD view
+12,Nuts_M10_3,12,NOT VISIBLE,0,,,,,occluded in this CAD view
+13,Nuts_M10_2,13,NOT VISIBLE,0,,,,,occluded in this CAD view
+14,Nuts_M10_1,14,NOT VISIBLE,0,,,,,occluded in this CAD view
+15,Bolts_M10_5,15,PRESENT,1226,1.85,0.0,0.91,0.68,"part found (texture 1.8, contrast 0.91, outline 0.68)"
+16,Bolts_M10_4,16,NOT VISIBLE,0,,,,,occluded in this CAD view
+17,Bolts_M10_3,17,NOT VISIBLE,0,,,,,occluded in this CAD view
+18,Bolts_M10_2,18,NOT VISIBLE,0,,,,,occluded in this CAD view
+19,Bolts_M10_1,19,PRESENT,1426,8.32,0.0,0.47,0.81,"part found (texture 8.3, contrast 0.47, outline 0.81)"
+20,Nuts_M8_6,20,NOT VISIBLE,0,,,,,occluded in this CAD view
+21,Nuts_M8_5,21,NOT VISIBLE,0,,,,,occluded in this CAD view
+22,Nuts_M8_4,22,NOT VISIBLE,0,,,,,occluded in this CAD view
+23,Nuts_M8_3,23,NOT VISIBLE,0,,,,,occluded in this CAD view
+24,Nuts_M8_2,24,NOT VISIBLE,0,,,,,occluded in this CAD view
+25,Nuts_M8_1,25,NOT VISIBLE,0,,,,,occluded in this CAD view
+26,Bolts_M8_6,26,NOT VISIBLE,0,,,,,occluded in this CAD view
+27,Bolts_M8_5,27,NOT VISIBLE,0,,,,,occluded in this CAD view
+28,Bolts_M8_4,28,PRESENT,3607,11.03,0.0,0.31,0.91,"part found (texture 11.0, contrast 0.31, outline 0.91)"
+29,Bolts_M8_3,29,PRESENT,3519,8.7,0.0,0.32,0.91,"part found (texture 8.7, contrast 0.32, outline 0.91)"
+30,Bolts_M8_2,30,ABSENT,3704,1.44,0.0,0.09,0.53,"region looks like bare surface/hole (texture 1.4, contrast 0.09)"
+31,Bolts_M8_1,31,ABSENT,3747,1.96,0.0,0.23,0.34,"region looks like bare surface/hole (texture 2.0, contrast 0.23)"
+32,Box,32,PRESENT,511882,0.34,0.0,0.64,0.57,outline edge support 0.57 (>= 0.3)
