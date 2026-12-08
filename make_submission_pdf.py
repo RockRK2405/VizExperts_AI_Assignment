@@ -12,7 +12,7 @@ from reportlab.pdfgen import canvas
 ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(ROOT, "submission", "VizExperts_Assignment_Submission.pdf")
 NAME = "Rudra Khale"
-EMAIL = "rudra.khale2023@vitstudent.ac.in"
+EMAIL = "rudrakhale242005@gmail.com"
 REPO = "github.com/RockRK2405/VizExperts_AI_Assignment"
 
 CASES = [
