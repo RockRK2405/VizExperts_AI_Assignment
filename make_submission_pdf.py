@@ -11,6 +11,7 @@ from reportlab.pdfgen import canvas
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(ROOT, "submission", "VizExperts_Assignment_Submission.pdf")
+NAME = "Rudra Khale"
 EMAIL = "rudra.khale2023@vitstudent.ac.in"
 REPO = "github.com/RockRK2405/VizExperts_AI_Assignment"
 
@@ -47,7 +48,7 @@ def header(c, title, page):
     c.drawString(28, H - 34, title)
     c.setFont("Helvetica", 8.5)
     c.setFillColor(colors.HexColor("#475569"))
-    c.drawString(28, 10, EMAIL)
+    c.drawString(28, 10, f"{NAME}  |  {EMAIL}")
     c.drawRightString(W - 28, 10, f"page {page}")
     c.setStrokeColor(colors.HexColor("#cbd5e1"))
     c.line(28, H - 42, W - 28, H - 42)
@@ -63,9 +64,10 @@ def main():
     y = H - 64
     c.setFont("Helvetica-Bold", 10.5)
     c.setFillColor(colors.black)
-    c.drawString(28, y, f"Email: {EMAIL}")
+    c.drawString(28, y, f"Name: {NAME}")
+    c.drawString(200, y, f"Email: {EMAIL}")
     c.setFont("Helvetica", 9.5)
-    c.drawString(330, y, f"Code: {REPO}  (part_presence.py)")
+    c.drawString(470, y, f"Code: {REPO}")
     y -= 22
     c.setFont("Helvetica-Bold", 12)
     c.drawString(28, y, "Problem Statement 1 - approach (classical CV, no training data needed)")
